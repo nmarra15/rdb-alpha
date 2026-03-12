@@ -179,3 +179,4 @@ find
 rmdir images
 rm images/background.png
 rm images/background.jpg
+rmdir images
