@@ -195,3 +195,7 @@ find
 find clients/assets/fonts
 find -name clients/assets/fonts
 find client/assets/fonts
+touch client/asssets/fonts/lato-bold.tff
+touch client/assets/fonts/lato-bold.tff
+rm client/assets/fonts/lato-bold.tff
+touch client/assets/fonts/lato-bold.ttf
