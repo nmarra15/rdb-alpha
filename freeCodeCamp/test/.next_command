@@ -63,3 +63,4 @@ ls --color=auto --1
 ls --color=auto --help
 ls --color=auto -1
 ls --color=auto -l
+cd has
