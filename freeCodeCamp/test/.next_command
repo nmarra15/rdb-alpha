@@ -204,3 +204,8 @@ find
 rm --help
 rm -r fonts
 ls --color=auto
+mkdir package.json
+ls --color=auto
+rmdir package.json
+ls --color=auto
+touch package.json
