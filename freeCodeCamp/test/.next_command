@@ -76,3 +76,5 @@ ls --color=auto
 more --help
 more index.js
 cd ..
+pwd
+cd ..
